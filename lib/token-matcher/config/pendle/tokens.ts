@@ -1562,6 +1562,39 @@ export const pendleTokensByChain: Record<string, PendleToken[]> = {
       "marketAddress": "0x762c652960afda4097b70f6084a0391bc516c84f",
       "expiry": "2027-07-15T00:00:00.000Z",
       "underlyingAsset": "0xf689555121e529ff0463e191f9bd9d1e496164a7"
+    },
+    {
+      "chainId": 1,
+      "address": "0x0a0da96b77427c31d9610a5b2d597769c65587fb",
+      "symbol": "PT-siUSD-01APR2027",
+      "name": "PT siUSD 01APR2027",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0x40adecdbad25a002cdd8bc494b9f8d2aa839114f",
+      "expiry": "2027-04-01T00:00:00.000Z",
+      "underlyingAsset": "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb"
+    },
+    {
+      "chainId": 1,
+      "address": "0x74c7d8a355c5c587b5854751ac28a3a9f80cf24b",
+      "symbol": "YT-siUSD-01APR2027",
+      "name": "YT siUSD 01APR2027",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0x40adecdbad25a002cdd8bc494b9f8d2aa839114f",
+      "expiry": "2027-04-01T00:00:00.000Z",
+      "underlyingAsset": "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb"
+    },
+    {
+      "chainId": 1,
+      "address": "0x9f30507c264cc6eb5be35b18ff9ad7b4539aa920",
+      "symbol": "SY-siUSD",
+      "name": "SY siUSD",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0x40adecdbad25a002cdd8bc494b9f8d2aa839114f",
+      "expiry": "2027-04-01T00:00:00.000Z",
+      "underlyingAsset": "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb"
     }
   ],
   "56": [
@@ -2030,6 +2063,39 @@ export const pendleTokensByChain: Record<string, PendleToken[]> = {
       "marketAddress": "0xbca6c9ded69fdbe22a7df7d8d4188c6a0bb38e05",
       "expiry": "2027-02-11T00:00:00.000Z",
       "underlyingAsset": "0x41b5bd97aa73e3ca7c21b32e7e1c9d8b9464f3fe"
+    },
+    {
+      "chainId": 8453,
+      "address": "0x64b5849cc8e76f76a7aa675c8ed46f70632c8e8f",
+      "symbol": "PT-reUSD-11MAR2027",
+      "name": "PT reUSD 11MAR2027",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0x5ef74e56579561dd9b724eb0ee4de4d386765aec",
+      "expiry": "2027-03-11T00:00:00.000Z",
+      "underlyingAsset": "0x7d214438d0f27afccc23b3d1e1a53906ace5cfea"
+    },
+    {
+      "chainId": 8453,
+      "address": "0xfadb3112b634051b123653f8edca6568a0807ac7",
+      "symbol": "YT-reUSD-11MAR2027",
+      "name": "YT reUSD 11MAR2027",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0x5ef74e56579561dd9b724eb0ee4de4d386765aec",
+      "expiry": "2027-03-11T00:00:00.000Z",
+      "underlyingAsset": "0x7d214438d0f27afccc23b3d1e1a53906ace5cfea"
+    },
+    {
+      "chainId": 8453,
+      "address": "0x3144ae64456a28bc55f19d0f76d6bbbd8a70da66",
+      "symbol": "SY-reUSD",
+      "name": "SY reUSD",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0x5ef74e56579561dd9b724eb0ee4de4d386765aec",
+      "expiry": "2027-03-11T00:00:00.000Z",
+      "underlyingAsset": "0x7d214438d0f27afccc23b3d1e1a53906ace5cfea"
     }
   ],
   "42161": [
