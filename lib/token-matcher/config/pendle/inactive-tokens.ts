@@ -15095,6 +15095,72 @@ export const pendleInactiveTokensByChain: Record<string, PendleToken[]> = {
     },
     {
       "chainId": 1,
+      "address": "0xecfafdc7741323a945a163ed068b5a3c43483957",
+      "symbol": "PT-reUSD-10DEC2026",
+      "name": "PT reUSD 10DEC2026",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0x13285bcbc27f92b47b4edb99d744c07b48c977c0",
+      "expiry": "2026-12-10T00:00:00.000Z",
+      "underlyingAsset": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72"
+    },
+    {
+      "chainId": 1,
+      "address": "0xa8bd3b21291ace53927b35563fc80615919e63d7",
+      "symbol": "YT-reUSD-10DEC2026",
+      "name": "YT reUSD 10DEC2026",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0x13285bcbc27f92b47b4edb99d744c07b48c977c0",
+      "expiry": "2026-12-10T00:00:00.000Z",
+      "underlyingAsset": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72"
+    },
+    {
+      "chainId": 1,
+      "address": "0x9487bd5a3b16ecb5f3184453e3ee75b800141648",
+      "symbol": "SY-reUSD",
+      "name": "SY reUSD",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0x13285bcbc27f92b47b4edb99d744c07b48c977c0",
+      "expiry": "2026-12-10T00:00:00.000Z",
+      "underlyingAsset": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72"
+    },
+    {
+      "chainId": 1,
+      "address": "0x2ae4f59e500b6ddeb88c480edf277eda54a00205",
+      "symbol": "PT-reUSDe-10DEC2026",
+      "name": "PT reUSDe 10DEC2026",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0x90b70c407f1077f8eb92bf423b44cd92329b737a",
+      "expiry": "2026-12-10T00:00:00.000Z",
+      "underlyingAsset": "0xddc0f880ff6e4e22e4b74632fbb43ce4df6ccc5a"
+    },
+    {
+      "chainId": 1,
+      "address": "0xfd9aa51f530369ff5024bc3f6d6f3a00a789f94a",
+      "symbol": "YT-reUSDe-10DEC2026",
+      "name": "YT reUSDe 10DEC2026",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0x90b70c407f1077f8eb92bf423b44cd92329b737a",
+      "expiry": "2026-12-10T00:00:00.000Z",
+      "underlyingAsset": "0xddc0f880ff6e4e22e4b74632fbb43ce4df6ccc5a"
+    },
+    {
+      "chainId": 1,
+      "address": "0x47dfd0c8eee949748c1d5cb6b695a4aba5fe7379",
+      "symbol": "SY-reUSDe",
+      "name": "SY reUSDe",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0x90b70c407f1077f8eb92bf423b44cd92329b737a",
+      "expiry": "2026-12-10T00:00:00.000Z",
+      "underlyingAsset": "0xddc0f880ff6e4e22e4b74632fbb43ce4df6ccc5a"
+    },
+    {
+      "chainId": 1,
       "address": "0xbb6cdb98a2f8a9fb431fd1073eaa0a51422ac30d",
       "symbol": "PT-siUSD-20AUG2026",
       "name": "PT siUSD 20AUG2026",
@@ -15656,6 +15722,39 @@ export const pendleInactiveTokensByChain: Record<string, PendleToken[]> = {
     },
     {
       "chainId": 1,
+      "address": "0x47f4d6505e39998bbabf325def4c4861695ac8f5",
+      "symbol": "PT-NGI+-10DEC2026",
+      "name": "PT NGI+ 10DEC2026",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0x03005432d0f02c46d48ccd859d677d261640e5e1",
+      "expiry": "2026-12-10T00:00:00.000Z",
+      "underlyingAsset": "0xf252c5bd43907a6cab079e990845a37a7c5730d9"
+    },
+    {
+      "chainId": 1,
+      "address": "0x7a3d12d8262b0246f4bbf8da354272e73a831a4b",
+      "symbol": "YT-NGI+-10DEC2026",
+      "name": "YT NGI+ 10DEC2026",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0x03005432d0f02c46d48ccd859d677d261640e5e1",
+      "expiry": "2026-12-10T00:00:00.000Z",
+      "underlyingAsset": "0xf252c5bd43907a6cab079e990845a37a7c5730d9"
+    },
+    {
+      "chainId": 1,
+      "address": "0xcad69479358c1ef3560f29f278966df772abf42f",
+      "symbol": "SY-NGI+",
+      "name": "SY NGI+",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0x03005432d0f02c46d48ccd859d677d261640e5e1",
+      "expiry": "2026-12-10T00:00:00.000Z",
+      "underlyingAsset": "0xf252c5bd43907a6cab079e990845a37a7c5730d9"
+    },
+    {
+      "chainId": 1,
       "address": "0xe2dbd6bafcd6b1da90483108f0f437addf7bd885",
       "symbol": "PT-sUSG-26NOV2026",
       "name": "PT sUSG 26NOV2026",
@@ -15686,6 +15785,39 @@ export const pendleInactiveTokensByChain: Record<string, PendleToken[]> = {
       "marketAddress": "0x68b647308f86f8669eaced155a9168769ce72265",
       "expiry": "2026-11-26T00:00:00.000Z",
       "underlyingAsset": "0xf17d6f98a5c6eaa99d149079984119e0a4ef6900"
+    },
+    {
+      "chainId": 1,
+      "address": "0xf1a905616171e1472b0c71eaa9caf7f224f04916",
+      "symbol": "PT-FLHYon-10DEC2026",
+      "name": "PT FLHYon 10DEC2026",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0x81516d5c0924bdaed5ecffc65ba23d555d1511a1",
+      "expiry": "2026-12-10T00:00:00.000Z",
+      "underlyingAsset": "0x54c1ff361b402f66c13107421e6a431c3375ef24"
+    },
+    {
+      "chainId": 1,
+      "address": "0x509f15b4608d703516f4fc8544b0e5e7eef9d416",
+      "symbol": "YT-FLHYon-10DEC2026",
+      "name": "YT FLHYon 10DEC2026",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0x81516d5c0924bdaed5ecffc65ba23d555d1511a1",
+      "expiry": "2026-12-10T00:00:00.000Z",
+      "underlyingAsset": "0x54c1ff361b402f66c13107421e6a431c3375ef24"
+    },
+    {
+      "chainId": 1,
+      "address": "0x3387db684c5cefe4244a243a4468c086591a5c12",
+      "symbol": "SY-FLHYon",
+      "name": "SY FLHYon",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0x81516d5c0924bdaed5ecffc65ba23d555d1511a1",
+      "expiry": "2026-12-10T00:00:00.000Z",
+      "underlyingAsset": "0x54c1ff361b402f66c13107421e6a431c3375ef24"
     }
   ],
   "56": [
