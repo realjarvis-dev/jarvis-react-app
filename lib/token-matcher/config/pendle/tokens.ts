@@ -146,72 +146,6 @@ export const pendleTokensByChain: Record<string, PendleToken[]> = {
     },
     {
       "chainId": 1,
-      "address": "0xecfafdc7741323a945a163ed068b5a3c43483957",
-      "symbol": "PT-reUSD-10DEC2026",
-      "name": "PT reUSD 10DEC2026",
-      "decimals": 18,
-      "tokenType": "pt",
-      "marketAddress": "0x13285bcbc27f92b47b4edb99d744c07b48c977c0",
-      "expiry": "2026-12-10T00:00:00.000Z",
-      "underlyingAsset": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72"
-    },
-    {
-      "chainId": 1,
-      "address": "0xa8bd3b21291ace53927b35563fc80615919e63d7",
-      "symbol": "YT-reUSD-10DEC2026",
-      "name": "YT reUSD 10DEC2026",
-      "decimals": 18,
-      "tokenType": "yt",
-      "marketAddress": "0x13285bcbc27f92b47b4edb99d744c07b48c977c0",
-      "expiry": "2026-12-10T00:00:00.000Z",
-      "underlyingAsset": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72"
-    },
-    {
-      "chainId": 1,
-      "address": "0x9487bd5a3b16ecb5f3184453e3ee75b800141648",
-      "symbol": "SY-reUSD",
-      "name": "SY reUSD",
-      "decimals": 18,
-      "tokenType": "sy",
-      "marketAddress": "0x13285bcbc27f92b47b4edb99d744c07b48c977c0",
-      "expiry": "2026-12-10T00:00:00.000Z",
-      "underlyingAsset": "0x5086bf358635b81d8c47c66d1c8b9e567db70c72"
-    },
-    {
-      "chainId": 1,
-      "address": "0x2ae4f59e500b6ddeb88c480edf277eda54a00205",
-      "symbol": "PT-reUSDe-10DEC2026",
-      "name": "PT reUSDe 10DEC2026",
-      "decimals": 18,
-      "tokenType": "pt",
-      "marketAddress": "0x90b70c407f1077f8eb92bf423b44cd92329b737a",
-      "expiry": "2026-12-10T00:00:00.000Z",
-      "underlyingAsset": "0xddc0f880ff6e4e22e4b74632fbb43ce4df6ccc5a"
-    },
-    {
-      "chainId": 1,
-      "address": "0xfd9aa51f530369ff5024bc3f6d6f3a00a789f94a",
-      "symbol": "YT-reUSDe-10DEC2026",
-      "name": "YT reUSDe 10DEC2026",
-      "decimals": 18,
-      "tokenType": "yt",
-      "marketAddress": "0x90b70c407f1077f8eb92bf423b44cd92329b737a",
-      "expiry": "2026-12-10T00:00:00.000Z",
-      "underlyingAsset": "0xddc0f880ff6e4e22e4b74632fbb43ce4df6ccc5a"
-    },
-    {
-      "chainId": 1,
-      "address": "0x47dfd0c8eee949748c1d5cb6b695a4aba5fe7379",
-      "symbol": "SY-reUSDe",
-      "name": "SY reUSDe",
-      "decimals": 18,
-      "tokenType": "sy",
-      "marketAddress": "0x90b70c407f1077f8eb92bf423b44cd92329b737a",
-      "expiry": "2026-12-10T00:00:00.000Z",
-      "underlyingAsset": "0xddc0f880ff6e4e22e4b74632fbb43ce4df6ccc5a"
-    },
-    {
-      "chainId": 1,
       "address": "0x41f45d21502bde8211e94d94ef2eeebcfc48a6ac",
       "symbol": "PT-sUSD3-17DEC2026",
       "name": "PT sUSD3 17DEC2026",
@@ -407,39 +341,6 @@ export const pendleTokensByChain: Record<string, PendleToken[]> = {
       "marketAddress": "0xdf2e3e0250f679d6284a39a0c1a16a850a9d7aa6",
       "expiry": "2027-01-14T00:00:00.000Z",
       "underlyingAsset": "0xfaa9a0e1db9e22ae3a20b2b58a68dc24d053d066"
-    },
-    {
-      "chainId": 1,
-      "address": "0x47f4d6505e39998bbabf325def4c4861695ac8f5",
-      "symbol": "PT-NGI+-10DEC2026",
-      "name": "PT NGI+ 10DEC2026",
-      "decimals": 18,
-      "tokenType": "pt",
-      "marketAddress": "0x03005432d0f02c46d48ccd859d677d261640e5e1",
-      "expiry": "2026-12-10T00:00:00.000Z",
-      "underlyingAsset": "0xf252c5bd43907a6cab079e990845a37a7c5730d9"
-    },
-    {
-      "chainId": 1,
-      "address": "0x7a3d12d8262b0246f4bbf8da354272e73a831a4b",
-      "symbol": "YT-NGI+-10DEC2026",
-      "name": "YT NGI+ 10DEC2026",
-      "decimals": 18,
-      "tokenType": "yt",
-      "marketAddress": "0x03005432d0f02c46d48ccd859d677d261640e5e1",
-      "expiry": "2026-12-10T00:00:00.000Z",
-      "underlyingAsset": "0xf252c5bd43907a6cab079e990845a37a7c5730d9"
-    },
-    {
-      "chainId": 1,
-      "address": "0xcad69479358c1ef3560f29f278966df772abf42f",
-      "symbol": "SY-NGI+",
-      "name": "SY NGI+",
-      "decimals": 18,
-      "tokenType": "sy",
-      "marketAddress": "0x03005432d0f02c46d48ccd859d677d261640e5e1",
-      "expiry": "2026-12-10T00:00:00.000Z",
-      "underlyingAsset": "0xf252c5bd43907a6cab079e990845a37a7c5730d9"
     },
     {
       "chainId": 1,
@@ -671,39 +572,6 @@ export const pendleTokensByChain: Record<string, PendleToken[]> = {
       "marketAddress": "0xb7c7eafa97c0a2322c977576b88e71e6b8e8242d",
       "expiry": "2027-02-25T00:00:00.000Z",
       "underlyingAsset": "0x3d7d6fdf07ee548b939a80edbc9b2256d0cdc003"
-    },
-    {
-      "chainId": 1,
-      "address": "0xf1a905616171e1472b0c71eaa9caf7f224f04916",
-      "symbol": "PT-FLHYon-10DEC2026",
-      "name": "PT FLHYon 10DEC2026",
-      "decimals": 18,
-      "tokenType": "pt",
-      "marketAddress": "0x81516d5c0924bdaed5ecffc65ba23d555d1511a1",
-      "expiry": "2026-12-10T00:00:00.000Z",
-      "underlyingAsset": "0x54c1ff361b402f66c13107421e6a431c3375ef24"
-    },
-    {
-      "chainId": 1,
-      "address": "0x509f15b4608d703516f4fc8544b0e5e7eef9d416",
-      "symbol": "YT-FLHYon-10DEC2026",
-      "name": "YT FLHYon 10DEC2026",
-      "decimals": 18,
-      "tokenType": "yt",
-      "marketAddress": "0x81516d5c0924bdaed5ecffc65ba23d555d1511a1",
-      "expiry": "2026-12-10T00:00:00.000Z",
-      "underlyingAsset": "0x54c1ff361b402f66c13107421e6a431c3375ef24"
-    },
-    {
-      "chainId": 1,
-      "address": "0x3387db684c5cefe4244a243a4468c086591a5c12",
-      "symbol": "SY-FLHYon",
-      "name": "SY FLHYon",
-      "decimals": 18,
-      "tokenType": "sy",
-      "marketAddress": "0x81516d5c0924bdaed5ecffc65ba23d555d1511a1",
-      "expiry": "2026-12-10T00:00:00.000Z",
-      "underlyingAsset": "0x54c1ff361b402f66c13107421e6a431c3375ef24"
     },
     {
       "chainId": 1,
@@ -1595,6 +1463,72 @@ export const pendleTokensByChain: Record<string, PendleToken[]> = {
       "marketAddress": "0x40adecdbad25a002cdd8bc494b9f8d2aa839114f",
       "expiry": "2027-04-01T00:00:00.000Z",
       "underlyingAsset": "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb"
+    },
+    {
+      "chainId": 1,
+      "address": "0xcb7cfbcd9d3bf3333ebffcb04ff8a6888c348f96",
+      "symbol": "PT-ONyc-14JAN2027",
+      "name": "PT ONyc 14JAN2027",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0xd25930b7502918625ee217f5284bac039f72af15",
+      "expiry": "2027-01-14T00:00:00.000Z",
+      "underlyingAsset": "0xa0682844f5519b443a7a660418400c5869e185a8"
+    },
+    {
+      "chainId": 1,
+      "address": "0x8f678ec354516d731caee2b9c986075baf91d8d6",
+      "symbol": "YT-ONyc-14JAN2027",
+      "name": "YT ONyc 14JAN2027",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0xd25930b7502918625ee217f5284bac039f72af15",
+      "expiry": "2027-01-14T00:00:00.000Z",
+      "underlyingAsset": "0xa0682844f5519b443a7a660418400c5869e185a8"
+    },
+    {
+      "chainId": 1,
+      "address": "0x3b33951df346ed8de81c33451e3a5edb51e3838e",
+      "symbol": "SY-ONyc",
+      "name": "SY ONyc",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0xd25930b7502918625ee217f5284bac039f72af15",
+      "expiry": "2027-01-14T00:00:00.000Z",
+      "underlyingAsset": "0xa0682844f5519b443a7a660418400c5869e185a8"
+    },
+    {
+      "chainId": 1,
+      "address": "0xed1b4eb1de2c81c634e59e5cbc9f62d9eca7e41f",
+      "symbol": "PT-PGNGI+-08APR2027",
+      "name": "PT PGNGI+ 08APR2027",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0xe9de2a4b90c731a09a03a8987b6ba9dc2de7686e",
+      "expiry": "2027-04-08T00:00:00.000Z",
+      "underlyingAsset": "0x0e6fce64d9e32ebf5d7cf3f6ded501415eca374c"
+    },
+    {
+      "chainId": 1,
+      "address": "0xaaf17739967d1f904c4d490a9ec1ebd9ef99091c",
+      "symbol": "YT-PGNGI+-08APR2027",
+      "name": "YT PGNGI+ 08APR2027",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0xe9de2a4b90c731a09a03a8987b6ba9dc2de7686e",
+      "expiry": "2027-04-08T00:00:00.000Z",
+      "underlyingAsset": "0x0e6fce64d9e32ebf5d7cf3f6ded501415eca374c"
+    },
+    {
+      "chainId": 1,
+      "address": "0x8efc2a51f38ac22f52891189be18116f969ea172",
+      "symbol": "SY-PGNGI+",
+      "name": "SY PGNGI+",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0xe9de2a4b90c731a09a03a8987b6ba9dc2de7686e",
+      "expiry": "2027-04-08T00:00:00.000Z",
+      "underlyingAsset": "0x0e6fce64d9e32ebf5d7cf3f6ded501415eca374c"
     }
   ],
   "56": [
@@ -1997,6 +1931,138 @@ export const pendleTokensByChain: Record<string, PendleToken[]> = {
       "marketAddress": "0xe0c105dd9382e3b9ec197f573cc06ca912238bca",
       "expiry": "2027-01-07T00:00:00.000Z",
       "underlyingAsset": "0x4face8a423fc7c99e10c0dfe92fbd9633aa863fd"
+    },
+    {
+      "chainId": 8453,
+      "address": "0x065a77445757d6c1baa5441952cb5517a0e20cd7",
+      "symbol": "PT-USDe-28FEB2027",
+      "name": "PT USDe 28FEB2027",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0x520115fa6fbb5ec0a3b13805cae8c4ff48836fc2",
+      "expiry": "2027-02-28T00:00:00.000Z",
+      "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chainId": 8453,
+      "address": "0xe0c8491bf78e1789f3b1ec8d7a69dbd2983ff025",
+      "symbol": "YT-USDe-28FEB2027",
+      "name": "YT USDe 28FEB2027",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0x520115fa6fbb5ec0a3b13805cae8c4ff48836fc2",
+      "expiry": "2027-02-28T00:00:00.000Z",
+      "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chainId": 8453,
+      "address": "0x2fd5d7e8cfedb64064a7b80f147d0a3a5b00aa49",
+      "symbol": "SY-USDe",
+      "name": "SY USDe",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0x520115fa6fbb5ec0a3b13805cae8c4ff48836fc2",
+      "expiry": "2027-02-28T00:00:00.000Z",
+      "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chainId": 8453,
+      "address": "0x8fd93a272dba4511d5c3a56de9d439f4851ae48e",
+      "symbol": "PT-USDe-31MAY2027",
+      "name": "PT USDe 31MAY2027",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0x28509f0eb84602e006217d90b4af9fd26ee6b729",
+      "expiry": "2027-05-31T00:00:00.000Z",
+      "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chainId": 8453,
+      "address": "0x71c82540da319fdb9ede619ffa07ff8cc19b9c83",
+      "symbol": "YT-USDe-31MAY2027",
+      "name": "YT USDe 31MAY2027",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0x28509f0eb84602e006217d90b4af9fd26ee6b729",
+      "expiry": "2027-05-31T00:00:00.000Z",
+      "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chainId": 8453,
+      "address": "0x302e6c35012aa00e7df9a0fff02aaffa944629a9",
+      "symbol": "SY-USDe",
+      "name": "SY USDe",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0x28509f0eb84602e006217d90b4af9fd26ee6b729",
+      "expiry": "2027-05-31T00:00:00.000Z",
+      "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chainId": 8453,
+      "address": "0xbe454e51c5ab4af33e966448bb7c14fe2187a8c5",
+      "symbol": "PT-USDe-31AUG2027",
+      "name": "PT USDe 31AUG2027",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0x2db75c9adcc6fd049f667987bc0b13aa931fb235",
+      "expiry": "2027-08-31T00:00:00.000Z",
+      "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chainId": 8453,
+      "address": "0xa6450981911c7dab9ba040871f690a628433f37d",
+      "symbol": "YT-USDe-31AUG2027",
+      "name": "YT USDe 31AUG2027",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0x2db75c9adcc6fd049f667987bc0b13aa931fb235",
+      "expiry": "2027-08-31T00:00:00.000Z",
+      "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chainId": 8453,
+      "address": "0xca73dfce8d36cd4d63d5a3378e946b3d8636daff",
+      "symbol": "SY-USDe",
+      "name": "SY USDe",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0x2db75c9adcc6fd049f667987bc0b13aa931fb235",
+      "expiry": "2027-08-31T00:00:00.000Z",
+      "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chainId": 8453,
+      "address": "0x24f040ef66f15eab886f29accb3f0e3673fe7507",
+      "symbol": "PT-USDe-30NOV2027",
+      "name": "PT USDe 30NOV2027",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0x7a1770251b62622b39037e097d8b3bcff7bb2a83",
+      "expiry": "2027-11-30T00:00:00.000Z",
+      "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chainId": 8453,
+      "address": "0xda55e24f67ba2f2a21a5755d9ca062cc33752d58",
+      "symbol": "YT-USDe-30NOV2027",
+      "name": "YT USDe 30NOV2027",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0x7a1770251b62622b39037e097d8b3bcff7bb2a83",
+      "expiry": "2027-11-30T00:00:00.000Z",
+      "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    {
+      "chainId": 8453,
+      "address": "0xc1b5c7ad9c6e9e09aa90b0fb1540438390e1c444",
+      "symbol": "SY-USDe",
+      "name": "SY USDe",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0x7a1770251b62622b39037e097d8b3bcff7bb2a83",
+      "expiry": "2027-11-30T00:00:00.000Z",
+      "underlyingAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
     },
     {
       "chainId": 8453,
