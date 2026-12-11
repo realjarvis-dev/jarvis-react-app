@@ -1529,6 +1529,72 @@ export const pendleTokensByChain: Record<string, PendleToken[]> = {
       "marketAddress": "0xe9de2a4b90c731a09a03a8987b6ba9dc2de7686e",
       "expiry": "2027-04-08T00:00:00.000Z",
       "underlyingAsset": "0x0e6fce64d9e32ebf5d7cf3f6ded501415eca374c"
+    },
+    {
+      "chainId": 1,
+      "address": "0xc7907455f4504e36e810d004477dcf5ae842c5d5",
+      "symbol": "PT-USDfr-23DEC2027",
+      "name": "PT USDfr 23DEC2027",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0xfa443defac64189e7a3abcefeab585f3877d2815",
+      "expiry": "2027-12-23T00:00:00.000Z",
+      "underlyingAsset": "0xcc07e7c4e5e35affd47b351e420a22c667d7f83d"
+    },
+    {
+      "chainId": 1,
+      "address": "0x4376c33fcb44298400e4d13775c992086f838ce3",
+      "symbol": "YT-USDfr-23DEC2027",
+      "name": "YT USDfr 23DEC2027",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0xfa443defac64189e7a3abcefeab585f3877d2815",
+      "expiry": "2027-12-23T00:00:00.000Z",
+      "underlyingAsset": "0xcc07e7c4e5e35affd47b351e420a22c667d7f83d"
+    },
+    {
+      "chainId": 1,
+      "address": "0x0251f856ce1b6dfffd2bf2aa857d1abc0da492d7",
+      "symbol": "SY-USDfr",
+      "name": "SY USDfr",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0xfa443defac64189e7a3abcefeab585f3877d2815",
+      "expiry": "2027-12-23T00:00:00.000Z",
+      "underlyingAsset": "0xcc07e7c4e5e35affd47b351e420a22c667d7f83d"
+    },
+    {
+      "chainId": 1,
+      "address": "0x70acacd1f1ff668489eefa750af78cae475ae308",
+      "symbol": "PT-sUSDfr-23DEC2027",
+      "name": "PT sUSDfr 23DEC2027",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0x2a9d1ab9856e7350c20c06258d35273a46ae2e14",
+      "expiry": "2027-12-23T00:00:00.000Z",
+      "underlyingAsset": "0xaf559d1d59b33ca4b950ab2091372af8a773e234"
+    },
+    {
+      "chainId": 1,
+      "address": "0x69cce6778902803950d206c8c8e47d0676c8cd83",
+      "symbol": "YT-sUSDfr-23DEC2027",
+      "name": "YT sUSDfr 23DEC2027",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0x2a9d1ab9856e7350c20c06258d35273a46ae2e14",
+      "expiry": "2027-12-23T00:00:00.000Z",
+      "underlyingAsset": "0xaf559d1d59b33ca4b950ab2091372af8a773e234"
+    },
+    {
+      "chainId": 1,
+      "address": "0xf4889a3c86133bc3e009175db411ae6ed756bdeb",
+      "symbol": "SY-sUSDfr",
+      "name": "SY sUSDfr",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0x2a9d1ab9856e7350c20c06258d35273a46ae2e14",
+      "expiry": "2027-12-23T00:00:00.000Z",
+      "underlyingAsset": "0xaf559d1d59b33ca4b950ab2091372af8a773e234"
     }
   ],
   "56": [
