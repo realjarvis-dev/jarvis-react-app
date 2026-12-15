@@ -240,14 +240,6 @@ export const chains = [
     "mainnet": true
   },
   {
-    "key": "abs",
-    "chainType": "EVM",
-    "name": "Abstract",
-    "coin": "ETH",
-    "id": 2741,
-    "mainnet": true
-  },
-  {
     "key": "mop",
     "chainType": "EVM",
     "name": "Morph",
