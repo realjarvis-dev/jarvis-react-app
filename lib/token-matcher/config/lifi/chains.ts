@@ -248,6 +248,14 @@ export const chains = [
     "mainnet": true
   },
   {
+    "key": "alp",
+    "chainType": "EVM",
+    "name": "Alpen",
+    "coin": "ABTC",
+    "id": 29032,
+    "mainnet": true
+  },
+  {
     "key": "rsk",
     "chainType": "EVM",
     "name": "Rootstock",
