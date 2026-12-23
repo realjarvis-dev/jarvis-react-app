@@ -12884,39 +12884,6 @@ export const pendleInactiveTokensByChain: Record<string, PendleToken[]> = {
     },
     {
       "chainId": 1,
-      "address": "0xd7baa983d2a44409b4b8f23fc1152368bc5f10ad",
-      "symbol": "PT-sBOLD-25JUN2026",
-      "name": "PT sBOLD 25JUN2026",
-      "decimals": 18,
-      "tokenType": "pt",
-      "marketAddress": "0x926fac5b12544c2e7bfa8ce3dd83a4c8ed988da8",
-      "expiry": "2026-06-25T00:00:00.000Z",
-      "underlyingAsset": "0x50bd66d59911f5e086ec87ae43c811e0d059dd11"
-    },
-    {
-      "chainId": 1,
-      "address": "0xdb36f6a79e74777726e244f433ed53cb7d4da2f3",
-      "symbol": "YT-sBOLD-25JUN2026",
-      "name": "YT sBOLD 25JUN2026",
-      "decimals": 18,
-      "tokenType": "yt",
-      "marketAddress": "0x926fac5b12544c2e7bfa8ce3dd83a4c8ed988da8",
-      "expiry": "2026-06-25T00:00:00.000Z",
-      "underlyingAsset": "0x50bd66d59911f5e086ec87ae43c811e0d059dd11"
-    },
-    {
-      "chainId": 1,
-      "address": "0xa73fb4f3a3f3889e41387973afc542fa06785981",
-      "symbol": "SY-sBOLD",
-      "name": "SY sBOLD",
-      "decimals": 18,
-      "tokenType": "sy",
-      "marketAddress": "0x926fac5b12544c2e7bfa8ce3dd83a4c8ed988da8",
-      "expiry": "2026-06-25T00:00:00.000Z",
-      "underlyingAsset": "0x50bd66d59911f5e086ec87ae43c811e0d059dd11"
-    },
-    {
-      "chainId": 1,
       "address": "0x071030a222514de5b1353d5a8c668516af4e51fe",
       "symbol": "PT-DBIT-23APR2026",
       "name": "PT DBIT 23APR2026",
