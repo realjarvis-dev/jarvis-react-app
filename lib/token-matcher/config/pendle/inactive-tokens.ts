@@ -19228,6 +19228,39 @@ export const pendleInactiveTokensByChain: Record<string, PendleToken[]> = {
     },
     {
       "chainId": 8453,
+      "address": "0xe177d57cba726c7697e3845b8d0db8d593636842",
+      "symbol": "PT-GOOGLc-24DEC2026",
+      "name": "PT GOOGLc 24DEC2026",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0x9d91977cba597d910b1755b8acb3b616e3552f17",
+      "expiry": "2026-12-24T00:00:00.000Z",
+      "underlyingAsset": "0xa84fd9a6c622044c4228cbc36574e10d4ed9795f"
+    },
+    {
+      "chainId": 8453,
+      "address": "0x9e6a26bcdd73b7299526af6845590dc06907afe5",
+      "symbol": "YT-GOOGLc-24DEC2026",
+      "name": "YT GOOGLc 24DEC2026",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0x9d91977cba597d910b1755b8acb3b616e3552f17",
+      "expiry": "2026-12-24T00:00:00.000Z",
+      "underlyingAsset": "0xa84fd9a6c622044c4228cbc36574e10d4ed9795f"
+    },
+    {
+      "chainId": 8453,
+      "address": "0x24b6adcf6b5890006e67f71b03d706c1b8e0c8a3",
+      "symbol": "SY-GOOGLc",
+      "name": "SY GOOGLc",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0x9d91977cba597d910b1755b8acb3b616e3552f17",
+      "expiry": "2026-12-24T00:00:00.000Z",
+      "underlyingAsset": "0xa84fd9a6c622044c4228cbc36574e10d4ed9795f"
+    },
+    {
+      "chainId": 8453,
       "address": "0xbb4fa06ea64e777c037aad9db404643100584b3d",
       "symbol": "PT-deJAAA-26NOV2026",
       "name": "PT deJAAA 26NOV2026",
