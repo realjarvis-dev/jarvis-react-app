@@ -1463,6 +1463,39 @@ export const pendleTokensByChain: Record<string, PendleToken[]> = {
       "marketAddress": "0x2a9d1ab9856e7350c20c06258d35273a46ae2e14",
       "expiry": "2027-12-23T00:00:00.000Z",
       "underlyingAsset": "0xaf559d1d59b33ca4b950ab2091372af8a773e234"
+    },
+    {
+      "chainId": 1,
+      "address": "0xb3438776859ec42f77c325a832b1a8b5b760414c",
+      "symbol": "PT-sAID-08JUL2027",
+      "name": "PT sAID 08JUL2027",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0x56613f1e0ab228e864da15ed0013b797fef36db9",
+      "expiry": "2027-07-08T00:00:00.000Z",
+      "underlyingAsset": "0xb3b3c527ba57cd61648e2ec2f5e006a0b390a9f8"
+    },
+    {
+      "chainId": 1,
+      "address": "0x3153298139745e8effbb7e431cf39d9b5d7ebf20",
+      "symbol": "YT-sAID-08JUL2027",
+      "name": "YT sAID 08JUL2027",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0x56613f1e0ab228e864da15ed0013b797fef36db9",
+      "expiry": "2027-07-08T00:00:00.000Z",
+      "underlyingAsset": "0xb3b3c527ba57cd61648e2ec2f5e006a0b390a9f8"
+    },
+    {
+      "chainId": 1,
+      "address": "0x39fb0bb5d696ec6da2d827649cf3a3f00299d2dd",
+      "symbol": "SY-sAID",
+      "name": "SY sAID",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0x56613f1e0ab228e864da15ed0013b797fef36db9",
+      "expiry": "2027-07-08T00:00:00.000Z",
+      "underlyingAsset": "0xb3b3c527ba57cd61648e2ec2f5e006a0b390a9f8"
     }
   ],
   "56": [
