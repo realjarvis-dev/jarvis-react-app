@@ -15590,6 +15590,39 @@ export const pendleInactiveTokensByChain: Record<string, PendleToken[]> = {
     },
     {
       "chainId": 1,
+      "address": "0xf6e9dd9696bf932864ebbcd34395221a16f3c62b",
+      "symbol": "PT-sAID-31DEC2026",
+      "name": "PT sAID 31DEC2026",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0x50d746e1c7987396b47b0a95ebd94bccaaf7a2d9",
+      "expiry": "2026-12-31T00:00:00.000Z",
+      "underlyingAsset": "0xb3b3c527ba57cd61648e2ec2f5e006a0b390a9f8"
+    },
+    {
+      "chainId": 1,
+      "address": "0x4f26c150c90f1bfe2009cd26bd1d998a800dbbb4",
+      "symbol": "YT-sAID-31DEC2026",
+      "name": "YT sAID 31DEC2026",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0x50d746e1c7987396b47b0a95ebd94bccaaf7a2d9",
+      "expiry": "2026-12-31T00:00:00.000Z",
+      "underlyingAsset": "0xb3b3c527ba57cd61648e2ec2f5e006a0b390a9f8"
+    },
+    {
+      "chainId": 1,
+      "address": "0x39fb0bb5d696ec6da2d827649cf3a3f00299d2dd",
+      "symbol": "SY-sAID",
+      "name": "SY sAID",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0x50d746e1c7987396b47b0a95ebd94bccaaf7a2d9",
+      "expiry": "2026-12-31T00:00:00.000Z",
+      "underlyingAsset": "0xb3b3c527ba57cd61648e2ec2f5e006a0b390a9f8"
+    },
+    {
+      "chainId": 1,
       "address": "0x17c47b0cedec9b41e639f5ec1a053e9135db2a6d",
       "symbol": "PT-SIERRA-22OCT2026",
       "name": "PT SIERRA 22OCT2026",
@@ -17239,6 +17272,39 @@ export const pendleInactiveTokensByChain: Record<string, PendleToken[]> = {
       "marketAddress": "0x2e90f1f31b572313e84fde1a2a0507c2d9d8f225",
       "expiry": "2026-12-17T00:00:00.000Z",
       "underlyingAsset": "0xba46fc84409589f369c107e869c06809df3d9727"
+    },
+    {
+      "chainId": 56,
+      "address": "0xe0ec248ded4f3c0c93ec4632f5ce7bd14595886b",
+      "symbol": "PT-sUSDu-31DEC2026",
+      "name": "PT sUSDu 31DEC2026",
+      "decimals": 18,
+      "tokenType": "pt",
+      "marketAddress": "0xf037cb48fe2ca1cf785df2c34f4efec96fab8be8",
+      "expiry": "2026-12-31T00:00:00.000Z",
+      "underlyingAsset": "0x385c279445581a186a4182a5503094ebb652ec71"
+    },
+    {
+      "chainId": 56,
+      "address": "0x3945a702bdc056eea913e1b3c833e110c512df4f",
+      "symbol": "YT-sUSDu-31DEC2026",
+      "name": "YT sUSDu 31DEC2026",
+      "decimals": 18,
+      "tokenType": "yt",
+      "marketAddress": "0xf037cb48fe2ca1cf785df2c34f4efec96fab8be8",
+      "expiry": "2026-12-31T00:00:00.000Z",
+      "underlyingAsset": "0x385c279445581a186a4182a5503094ebb652ec71"
+    },
+    {
+      "chainId": 56,
+      "address": "0xea8b6cb6157762ad63b9272bd82fc3fc06410c10",
+      "symbol": "SY-sUSDu",
+      "name": "SY sUSDu",
+      "decimals": 18,
+      "tokenType": "sy",
+      "marketAddress": "0xf037cb48fe2ca1cf785df2c34f4efec96fab8be8",
+      "expiry": "2026-12-31T00:00:00.000Z",
+      "underlyingAsset": "0x385c279445581a186a4182a5503094ebb652ec71"
     }
   ],
   "146": [
